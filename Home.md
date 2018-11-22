@@ -3,10 +3,10 @@
 The Simplex Solver is cross-package plugin and tool for dealing with complex blendshape combos in for high-end facial rigs.
 
 Simplex Solver是一个跨DCC的插件工具，用于处理高级面部绑定中复杂的混合形状组合。
-[[About](关于)]
+[[关于](About)]
 
-[[Basic Usage](基本使用)]
+[[基本使用](Basic Usage)]
 
-[[UI Explanation](UI说明)]
+[[UI说明](UI Explanation)]
 
-[[Documentation and API](文档和API)]
+[[文档和API](Documentation and API)]
